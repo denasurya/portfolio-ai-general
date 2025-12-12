@@ -69,7 +69,7 @@ const Hero: React.FC = () => {
             className="mt-8 flex flex-col sm:flex-row justify-center gap-4"
           >
             <Button href="#projects">
-              Lihat Proyek Saya
+              Lihat Projects Saya
             </Button>
             <Button href="#contact">
               Hubungi Saya

@@ -35,7 +35,7 @@ export const projects: Project[] = [
     category: "Studi Kasus: Operational Efficiency & AI Transformation",
     description: "Berawal dari identifikasi inefisiensi operasional dalam pembuatan dokumen internal yang repetitif dan memakan waktu. Saya memimpin pengembangan platform otomatis berbasis AI ini untuk menyederhanakan alur kerja administrasi yang kompleks.",
     features: [
-      "High Impact Automation: Terbukti memangkas waktu kerja manual sebesar >95% (efisiensi dari rata-rata 4 jam menjadi <15 menit per dokumen) melalui otomatisasi cerdas.",
+      "High Impact Automation: Terbukti memangkas waktu kerja manual sebesar >95% (efisiensi dari rata-rata 4 jam menjadi <10 menit per dokumen) melalui otomatisasi cerdas.",
       "Change Management & Adoption: Memimpin sesi pelatihan internal (In-House Training) sebagai langkah strategis untuk memastikan adopsi teknologi berjalan mulus di seluruh tim operasional.",
       "End-to-End Execution: Merancang solusi web satu halaman (Single Page Application) dan mengelola keseluruhan proses dari ideasi, eksekusi teknis, hingga validasi pengguna aktif."
     ],
@@ -47,7 +47,7 @@ export const projects: Project[] = [
     caseStudy: {
       story: `
         <h2>The Why</h2>
-        <p>Dalam analisis proses operasional, saya menemukan bahwa tim menghabiskan lebih dari 4 jam untuk tugas rutin yang repetitif. Untuk mengatasi hal ini, saya memimpin pengembangan Cipta Ajar AI, sebuah solusi otomatisasi berbasis AI yang terbukti memangkas waktu kerja manual hingga >95% (4 jam → <15 menit).</p>
+        <p>Dalam analisis proses operasional, saya menemukan bahwa tim menghabiskan lebih dari 4 jam untuk tugas rutin yang repetitif. Untuk mengatasi hal ini, saya memimpin pengembangan Cipta Ajar AI, sebuah solusi otomatisasi berbasis AI yang terbukti memangkas waktu kerja manual hingga >95% (4 jam → <10 menit).</p>
         
         <h2>The How</h2>
         <p>Sebagai Product Lead & AI Implementation, saya mengelola proses end-to-end mulai dari identifikasi masalah, perancangan solusi, hingga validasi pengguna. Saya merancang alur kerja yang ringkas dan user-friendly, serta mengintegrasikan teknologi Generative AI (Gemini API) untuk mempercepat implementasi dan memastikan adopsi teknologi berjalan mulus.</p>

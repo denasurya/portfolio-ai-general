@@ -24,7 +24,7 @@ const Navbar: React.FC = () => {
 
   const navLinks = [
     { to: "hero", label: "Beranda" },
-    { to: "projects", label: "Proyek" },
+    { to: "projects", label: "Projects" },
     { to: "about", label: "Tentang Saya" },
     { to: "skills", label: "Keahlian" },
     { to: "contact", label: "Kontak" },
